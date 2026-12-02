@@ -3,6 +3,6 @@
 .hero-mobile{display:none}.hero-mask{background:linear-gradient(90deg,#c0e8f4 0%,#c6eaf4 47%,transparent 57%)}@media(max-width:760px){.hero-photo{display:none}.hero-mobile{display:block;position:absolute;inset:auto 0 0;height:270px}.hero-mask{background:linear-gradient(#c7eaf4 0%,#c7eaf4 52%,transparent 65%)}}
 
 @media(max-width:760px){.hero-mobile img{object-position:70% center}}
-.hero-photo { left: 0 !important; right: 0 !important; -webkit-mask-image: none !important; mask-image: none !important; }
-.hero-photo img { object-fit: cover !important; object-position: right bottom !important; }
-.hero-mask { background: linear-gradient(90deg, #c0e8f4 0%, #c6eaf4 25%, transparent 45%) !important; }
+.hero-photo { left: 35% !important; right: 0 !important; background: #c6eaf4 !important; }
+.hero-photo img { object-fit: contain !important; object-position: right bottom !important; }
+.hero-mask { background: linear-gradient(90deg, #c0e8f4 0%, #c6eaf4 35%, rgba(198,234,244,0.85) 42%, transparent 55%) !important; }
